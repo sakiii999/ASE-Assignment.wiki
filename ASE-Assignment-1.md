@@ -10,7 +10,7 @@
 
 ### Here is the class diagram of chat application 
 
-![](http://oi63.tinypic.com/2i736g4.jpg)
+![](http://oi66.tinypic.com/154zs5g.jpg)
 
 ### Here is the snapshot for Open Issues
 
