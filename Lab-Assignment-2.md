@@ -39,3 +39,9 @@
 ## Maps & Weather Showcase
 
 ![](http://oi68.tinypic.com/1ori1f.jpg)
+
+## JS Lint Report
+
+![](http://oi67.tinypic.com/14xjexs.jpg)
+
+![](http://oi66.tinypic.com/rvdoap.jpg)
