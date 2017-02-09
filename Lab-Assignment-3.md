@@ -2,8 +2,7 @@
 
 ## Login Page
 
-![][url=https://ibb.co/mzv7rF][img]https://image.ibb.co/kLLJyv/Login_Page.png[/img][/url]
-[url=https://imgbb.com/]instant image hosting[/url]
+![]https://image.ibb.co/kLLJyv/Login_Page.png
 
 ## Google Sign In Page
 
