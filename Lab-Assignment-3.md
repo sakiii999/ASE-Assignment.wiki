@@ -2,7 +2,7 @@
 
 ## Login Page
 
-![]https://image.ibb.co/kLLJyv/Login_Page.png
+![]https://preview.ibb.co/d0WQdv/Login_Page.png
 
 ## Google Sign In Page
 
