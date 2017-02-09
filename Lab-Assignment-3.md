@@ -2,7 +2,7 @@
 
 ## Login Page
 
-![]https://e06i.imgup.net/LoginPageee95.png
+![url=https://a37i.imgup.net/GoogleSigne874.png][img]https://a37t.imgup.net/GoogleSigne874.jpg[/img][/url]
 
 ## Google Sign In Page
 
