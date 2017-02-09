@@ -2,7 +2,7 @@
 
 ## Login Page
 
-![]https://preview.ibb.co/d0WQdv/Login_Page.png
+![]https://e06i.imgup.net/LoginPageee95.png
 
 ## Google Sign In Page
 
