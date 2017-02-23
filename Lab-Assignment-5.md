@@ -2,7 +2,7 @@
 
 ## Emulator and Design Code
 
-![]()
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%205/Documentation/App%20in%20Emulator.png)
 
 ## Login Screen
 
@@ -10,7 +10,7 @@
 
 ## SignUp Screen
 
-![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%205/Documentation/Sign%20Up%20Window.png)
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%205/Documentation/Sign%20up%20Screen.png)
 
 ## Picture Upload options
 
@@ -22,7 +22,7 @@
 
 ## SignUp Screen filled with photo and user location details
 
-![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%205/Documentation/Sign%20up%20Screen.png)
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%205/Documentation/Sign%20Up%20Window.png)
 
 ## Maps with custom made marker i.e. user's image
 
@@ -31,4 +31,3 @@
 ## Map that display current location of the user
 
 ![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%205/Documentation/Maps%20with%20Marker%201.png)
-
