@@ -2,11 +2,11 @@
 
 ## Emulator and Design Code
 
-![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/App%20in%20Emulator.png)
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VR%20App%20in%20Emulator.png)
 
 ## Video Output on Android Device
 
-![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/App%20in%20Emulator.png)
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/Video%20Output%20on%20Screen.png)
 
 ## VR Application Screenshots
 
