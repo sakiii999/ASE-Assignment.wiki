@@ -1,3 +1,39 @@
+# Cardboard VR Application using Spatial Audio
+
+## Emulator and Design Code
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/App%20in%20Emulator.png)
+
+## Video Output on Android Device
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/App%20in%20Emulator.png)
+
+## VR Application Screenshots
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages1.png)
+
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages2.png)
+
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages3.png)
+
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages4.png)
+
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages5.png)
+
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages6.png)
+
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages7.png)
+
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages8.png)
+
+
 # Android Wear Application featuring Google Maps API
 
 ## Emulator and Design Code
