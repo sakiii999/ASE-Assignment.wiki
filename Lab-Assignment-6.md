@@ -1,4 +1,4 @@
-# Cardboard VR Application using Spatial Audio
+# Cardboard VR Application using Spatial Audio and 360 Video
 
 ## Emulator and Design Code
 
@@ -8,7 +8,7 @@
 
 ![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/Video%20Output%20on%20Screen.png)
 
-## VR Application Screenshots
+## VR Application Video Screenshots
 
 ![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%206/Documentation/VRImages1.png)
 
