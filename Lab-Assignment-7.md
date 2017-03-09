@@ -27,3 +27,7 @@
 ## Android Search Results
 
 ![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%207/Documentation/Android%20Search%20Results.png)
+
+## Test Cases
+
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%207/Documentation/Test%20Cases.png)
