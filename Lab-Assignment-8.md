@@ -1,4 +1,4 @@
-# HTML with Cordova Plugin and Android Application using IONIC Framework
+# HTML with Cordova Plugin and Android Application using IONIC Framework and YSlow Analysis
 
 ## Login Page Layout with YSlow Grading
 
@@ -22,7 +22,7 @@
 
 ## Android Login Page
 
-![]()
+![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%208/Documentation/Android%20Login%20Screen.png)
 
 ## Android Home Screen Layout
 
@@ -35,4 +35,3 @@
 ## Barcode information using Barcode Plugin
 
 ![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%208/Documentation/Barcode%20Information.png)
-
