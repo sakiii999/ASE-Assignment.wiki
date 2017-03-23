@@ -1,4 +1,4 @@
-# MashUp Application with Private REST service
+# MashUp Application using Private REST Service
 
 ## Home Page
 
