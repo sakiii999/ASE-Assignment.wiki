@@ -52,10 +52,14 @@
 
 ![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%2010/Documentation/IDE%20Code%201.jpg)
 
-## Amazon Instance
+## Amazon Instance Running
 
 ![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%2010/Documentation/Amazon%20Instance.png)
 
 ## Amazon Project Upload
 
 ![](https://github.com/sakiii999/ASE-Assignment/blob/master/Lab%20Assignment%2010/Documentation/AWS%20Project%20Upload.png)
+
+## Amazon Web Services hosted link
+
+https://http://sample-env-1.huypwpnfwf.us-west-2.elasticbeanstalk.com/
