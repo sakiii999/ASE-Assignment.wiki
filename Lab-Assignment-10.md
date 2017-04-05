@@ -62,4 +62,4 @@
 
 ## Amazon Web Services hosted link
 
-https://http://sample-env-1.huypwpnfwf.us-west-2.elasticbeanstalk.com/
+http://sample-env-1.huypwpnfwf.us-west-2.elasticbeanstalk.com/
